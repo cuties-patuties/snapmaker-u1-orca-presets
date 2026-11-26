@@ -40,13 +40,13 @@ on loops.
 
 | Preset | Based on | Settings |
 |---|---|---|
-| Elegoo Rapid PLA+ @U1 | Generic PLA High Speed | 225 °C, max flow 22 mm³/s |
+| Elegoo Rapid PLA+ @U1 | Generic PLA High Speed | 225 °C, max flow 21 mm³/s |
 | SUNLU High Speed Matte PLA @U1 | Generic PLA High Speed | 220 °C, bed 60 °C, max flow 18 mm³/s |
 | TPU 95A @U1 | Generic TPU | 225 °C, bed 45 °C, max flow 3.5 mm³/s |
 | TPU 95A low stringing @U1 | Generic TPU | 225 °C, bed 45 °C, max flow 3 mm³/s, wipe, slower retraction |
 
 **The max flow values limit print speed more than anything else, and they depend on the spool and the printer.**
-The Elegoo value comes from Orca's max volumetric speed test on one U1 (defects from 26 mm³/s, set to 22). The SUNLU
+The Elegoo value comes from Orca's max volumetric speed test on one U1 (defects from 26 mm³/s, set to 21). The SUNLU
 value is an estimate that has not been tested yet. Run the test yourself (Calibration > Max flowrate, for example
 8 to 30 mm³/s in steps of 0.5) and set your own value under the filament's "Max volumetric speed".
 
