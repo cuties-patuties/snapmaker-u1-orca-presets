@@ -20,12 +20,12 @@
         "1",
         "1"
     ],
+    "sparse_infill_density": "10%",
     "sparse_infill_pattern": "adaptivecubic",
     "support_style": "organic",
+    "top_shell_thickness": "0.8",
     "version": "2.3.4.4",
     "wall_generator": "arachne",
-    "wall_loops": "3",
-    "wall_sequence": "inner-outer-inner wall",
     "wipe_on_loops": "1",
     "wipe_tower_wall_type": "rectangle"
 }

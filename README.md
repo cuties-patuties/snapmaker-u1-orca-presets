@@ -24,17 +24,19 @@ In that case copy the `process` and `filament` folders into that account folder.
 
 | Preset | Use | What differs from Snapmaker's preset |
 |---|---|---|
-| 0.20mm Standard (optimized) | Everyday, fast | 3 walls, inner-outer-inner wall order, Arachne walls, adaptive cubic infill 15 %, scarf seams |
+| 0.20mm Standard (optimized) | Everyday, fastest | Arachne walls, adaptive cubic infill 10 %, 0.8 mm top shell, scarf seams (2 walls like Snapmaker's; use Balanced / High Quality for 3 walls) |
 | 0.20mm Balanced (optimized) | Visible surfaces, faster than HQ | Based on High Quality; outer wall 120 mm/s @ 3000 mm/s², inner wall 200 mm/s @ 5000 |
 | 0.20mm High Quality (optimized) | Best 0.20 mm surface | 3 walls, aligned seam with scarf, default acceleration 8000 (walls and top keep their own) |
 | 0.16mm Standard (optimized) | Finer layers | Arachne, adaptive cubic 10 %, infill combination, scarf seams |
 | 0.12mm Standard (optimized) | Fine detail | As 0.16, plus outer wall 90 mm/s |
+| 0.10mm Standard (optimized) | Fine detail | Like 0.12 with 0.10 mm layers (first layer stays 0.20) |
 | 0.08mm Standard (optimized) | Very fine detail | As 0.12, outer wall 90 mm/s |
 | 0.10mm Color Mixing (optimized) | Snapmaker's colour mixing mode | Same base changes as 0.12 |
+| 0.12 / 0.10 / 0.08mm Small parts (low stringing) | Tiny, detailed parts (minis, small guns) | Like Standard, but outer wall 60 / inner wall 120 mm/s, acceleration 5000, no travel detours, fewer infill retractions. Use with a "small parts" filament preset |
 | 0.20 / 0.16mm TPU low stringing | TPU 95A | 2 walls, gyroid 15 %, lower accelerations, no travel detours |
 
 All of them also use a 25 mm prime tower with a 3 mm brim and 15 mm³ prime volume, a 0.6 mm bottom shell, and wipe
-on loops.
+on loops. Supports are off by default (Snapmaker's default); switch them on per model when it needs them.
 
 ## Filament presets
 
@@ -42,6 +44,7 @@ on loops.
 |---|---|---|
 | Elegoo Rapid PLA+ @U1 | Generic PLA High Speed | 225 °C, max flow 21 mm³/s |
 | SUNLU High Speed Matte PLA @U1 | Generic PLA High Speed | 220 °C, bed 60 °C, max flow 18 mm³/s |
+| Elegoo Rapid PLA+ small parts @U1 / SUNLU High Speed Matte PLA small parts @U1 | as above | Less stringing on tiny parts: nozzle 10 °C cooler (first layer unchanged), retraction 40 mm/s from 0.5 mm travel, z-hop 0.2 mm, at least 8 s per layer |
 | TPU 95A @U1 | Generic TPU | 225 °C, bed 45 °C, max flow 3.5 mm³/s |
 | TPU 95A low stringing @U1 | Generic TPU | 225 °C, bed 45 °C, max flow 3 mm³/s, wipe, slower retraction |
 

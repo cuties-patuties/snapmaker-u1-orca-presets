@@ -13,12 +13,12 @@
     "prime_volume": "15",
     "print_settings_id": "0.20mm High Quality (optimized)",
     "resolution": "0.004",
-    "scarf_angle_threshold": "155",
-    "seam_position": "aligned",
     "seam_slope_conditional": "1",
     "seam_slope_type": "external",
     "slice_closing_radius": "0.01",
-    "slowdown_for_curled_perimeters": "1",
+    "slowdown_for_curled_perimeters": [
+        "1"
+    ],
     "sparse_infill_pattern": "adaptivecubic",
     "support_style": "organic",
     "version": "2.3.4.4",

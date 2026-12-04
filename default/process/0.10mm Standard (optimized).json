@@ -1,0 +1,47 @@
+{
+    "bottom_shell_thickness": "0.6",
+    "default_acceleration": [
+        "10000"
+    ],
+    "from": "User",
+    "infill_combination": "1",
+    "infill_combination_max_layer_height": "80%",
+    "inherits": "0.12mm Standard @Snapmaker U1 (0.4 nozzle)",
+    "inner_wall_speed": [
+        "200"
+    ],
+    "internal_solid_infill_speed": [
+        "250"
+    ],
+    "is_custom_defined": "0",
+    "layer_height": "0.1",
+    "name": "0.10mm Standard (optimized)",
+    "outer_wall_speed": [
+        "90"
+    ],
+    "prime_tower_brim_width": "3",
+    "prime_tower_width": "25",
+    "prime_volume": "15",
+    "print_settings_id": "0.10mm Standard (optimized)",
+    "reduce_crossing_wall": "1",
+    "resolution": "0.004",
+    "seam_slope_conditional": "1",
+    "seam_slope_type": "external",
+    "slice_closing_radius": "0.01",
+    "slowdown_for_curled_perimeters": [
+        "1"
+    ],
+    "sparse_infill_density": "10%",
+    "sparse_infill_pattern": "adaptivecubic",
+    "sparse_infill_speed": [
+        "270"
+    ],
+    "support_style": "organic",
+    "support_threshold_angle": "30",
+    "support_top_z_distance": "0.2",
+    "top_shell_thickness": "0.8",
+    "version": "2.3.4.4",
+    "wall_generator": "arachne",
+    "wipe_on_loops": "1",
+    "wipe_tower_wall_type": "rectangle"
+}
