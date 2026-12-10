@@ -12,7 +12,7 @@
         "Elegoo"
     ],
     "from": "User",
-    "inherits": "Generic PLA High Speed",
+    "inherits": "Generic PLA High Speed @U1 0.4 nozzle",
     "is_custom_defined": "0",
     "name": "Elegoo Rapid PLA+ @U1",
     "nozzle_temperature": [

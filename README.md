@@ -1,8 +1,8 @@
 # Snapmaker U1 presets for Snapmaker Orca
 
 Process (print quality) and filament presets for the **Snapmaker U1 with 0.4 mm nozzles**, tuned on top of
-Snapmaker's own U1 presets. They were made with Snapmaker Orca 2.4.1, and each one inherits from a built-in Snapmaker
-preset, so they need a Snapmaker Orca version that has the U1 profiles.
+Snapmaker's own U1 presets. They were made with Snapmaker Orca 2.4.1 and checked against 2.4.2 (U1 profiles 02.03.09.00), and each one
+inherits from a built-in Snapmaker preset, so they need Snapmaker Orca 2.4.2 or newer.
 
 ## Install
 
@@ -32,7 +32,6 @@ In that case copy the `process` and `filament` folders into that account folder.
 | 0.10mm Standard (optimized) | Fine detail | Like 0.12 with 0.10 mm layers (first layer stays 0.20) |
 | 0.08mm Standard (optimized) | Very fine detail | As 0.12, outer wall 90 mm/s |
 | 0.10mm Color Mixing (optimized) | Snapmaker's colour mixing mode | Same base changes as 0.12 |
-| 0.12 / 0.10 / 0.08mm Small parts (low stringing) | Tiny, detailed parts (minis, small guns) | Like Standard, but outer wall 60 / inner wall 120 mm/s, acceleration 5000, no travel detours, fewer infill retractions. Use with a "small parts" filament preset |
 | 0.20 / 0.16mm TPU low stringing | TPU 95A | 2 walls, gyroid 15 %, lower accelerations, no travel detours |
 
 All of them also use a 25 mm prime tower with a 3 mm brim and 15 mm³ prime volume, a 0.6 mm bottom shell, and wipe
@@ -42,11 +41,10 @@ on loops. Supports are off by default (Snapmaker's default); switch them on per 
 
 | Preset | Based on | Settings |
 |---|---|---|
-| Elegoo Rapid PLA+ @U1 | Generic PLA High Speed | 225 °C, max flow 21 mm³/s |
-| SUNLU High Speed Matte PLA @U1 | Generic PLA High Speed | 220 °C, bed 60 °C, max flow 18 mm³/s |
-| Elegoo Rapid PLA+ small parts @U1 / SUNLU High Speed Matte PLA small parts @U1 | as above | Less stringing on tiny parts: nozzle 10 °C cooler (first layer unchanged), retraction 40 mm/s from 0.5 mm travel, z-hop 0.2 mm, at least 8 s per layer |
-| TPU 95A @U1 | Generic TPU | 225 °C, bed 45 °C, max flow 3.5 mm³/s |
-| TPU 95A low stringing @U1 | Generic TPU | 225 °C, bed 45 °C, max flow 3 mm³/s, wipe, slower retraction |
+| Elegoo Rapid PLA+ @U1 | Generic PLA High Speed @U1 0.4 nozzle | 225 °C, max flow 21 mm³/s |
+| SUNLU High Speed Matte PLA @U1 | Generic PLA High Speed @U1 0.4 nozzle | 220 °C, bed 60 °C, max flow 18 mm³/s |
+| TPU 95A @U1 | Generic TPU @U1 0.4 nozzle | 225 °C, bed 45 °C, max flow 3.5 mm³/s |
+| TPU 95A low stringing @U1 | Generic TPU @U1 0.4 nozzle | 225 °C, bed 45 °C, max flow 3 mm³/s, wipe, slower retraction |
 
 **The max flow values limit print speed more than anything else, and they depend on the spool and the printer.**
 The Elegoo value comes from Orca's max volumetric speed test on one U1 (defects from 26 mm³/s, set to 21). The SUNLU

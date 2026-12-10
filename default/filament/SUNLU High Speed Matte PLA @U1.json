@@ -21,7 +21,7 @@
     "hot_plate_temp_initial_layer": [
         "60"
     ],
-    "inherits": "Generic PLA High Speed",
+    "inherits": "Generic PLA High Speed @U1 0.4 nozzle",
     "is_custom_defined": "0",
     "name": "SUNLU High Speed Matte PLA @U1",
     "nozzle_temperature": [

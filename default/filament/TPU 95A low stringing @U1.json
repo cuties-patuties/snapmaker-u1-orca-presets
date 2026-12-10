@@ -33,7 +33,7 @@
     "hot_plate_temp_initial_layer": [
         "45"
     ],
-    "inherits": "Generic TPU",
+    "inherits": "Generic TPU @U1 0.4 nozzle",
     "is_custom_defined": "0",
     "name": "TPU 95A low stringing @U1",
     "nozzle_temperature": [
